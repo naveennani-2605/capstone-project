@@ -12,3 +12,7 @@ This repository contains my capstone project.
 
 - Learn AI-assisted development
 - Build a production-ready application
+
+## Installation
+
+npm install
