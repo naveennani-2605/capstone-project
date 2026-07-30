@@ -23,3 +23,5 @@ feat:
 fix:
 docs:
 refactor:
+
+docs: add AI coding conventions
